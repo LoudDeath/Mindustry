@@ -1,0 +1,10 @@
+Mindustry by Anuken and the Mindustry contributors.
+Mindustry Solo is a modified edition based on Mindustry commit
+1a22b880576d2f8f97550280f76bfdd0d0069543.
+
+Modified on 2026-11-07 and 2026-11-08 to add VK Play integration and the Solo
+campaign. The public source snapshot was prepared on 2026-11-09.
+
+Mindustry and these modifications are distributed under GNU GPL version 3.
+See LICENSE. Third-party components retain their own license notices.
+See README.md and NOTICE.md in the source tree for build and source information.
